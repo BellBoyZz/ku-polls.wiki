@@ -1,4 +1,4 @@
-Welcome to the ku-polls wiki!
+# KU Polls
 
 [Vision Statement](https://github.com/BellBoyZz/ku-polls/wiki/Vision-Statement)
 
