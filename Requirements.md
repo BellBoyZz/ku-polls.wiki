@@ -6,4 +6,4 @@
 4. Web visitors will not be able to see the polls questions before the opening date.
 5. The polls should set a deadline for a vote. 
 6. User can modify the previous submission before deadline.
-7. A list of the polls choice should be clear and not ambiguous for better user's understanding.
+7. A list of the polls should be clear and not ambiguous for better user's understanding.
