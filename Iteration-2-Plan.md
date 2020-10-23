@@ -1,9 +1,9 @@
 ## Iteration 2 Plan
 
-**Goal:** Improve the navigation and page layout, and add an ending date for voting on a poll. Also externalize configuration data for security and portability.
+**Goal:** Improve the navigation and page layout, and add an ending date for voting on a poll. Also, externalize configuration data for security and portability.
 
 ## Features
-1. Improvement of the navigation.
+1. Improvement of navigation.
 2. Display the ending date for voting.
 3. Show all published poll questions and sort the newest one first.
 
