@@ -10,7 +10,12 @@
 
 
 ## Acceptance Criteria
-
+1. The authentication works.
+2. The list of choices show their previous selection for an authenticated user.
+3. The unauthenticated users can not vote.
+4. Web Application passes all unit tests.
+5. Styling the nice web and easy to read with CSS.
+6. All work is checked in, reviewed, and committed to GitHub.
 
 
 ## Retrospective and TA Suggestions
